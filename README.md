@@ -134,7 +134,7 @@ The `main` branch is protected: every change goes through a pull request and can
 
 Versions follow [Semantic Versioning](https://semver.org/) and are published as [GitHub releases](https://github.com/BnRomain/dog-breed-classification/releases): see the [contributing guide](CONTRIBUTING.md#versioning-and-releases).
 
-**Dependabot** monitors the Python dependencies and the GitHub Actions. Patch and minor updates are merged automatically once the required checks of `main` have passed. See also the [security policy](SECURITY.md) and the [wiki](https://github.com/BnRomain/dog-breed-classification/wiki).
+**Dependabot** monitors the Python dependencies and the GitHub Actions. Every update, major ones included, is merged automatically once the required checks of `main` have passed; a failing check keeps it open. See also the [security policy](SECURITY.md) and the [wiki](https://github.com/BnRomain/dog-breed-classification/wiki).
 
 ## 📄 Report, Slides and Talk Script
 
